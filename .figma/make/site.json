@@ -1,0 +1,10 @@
+{
+  "description": "Manage inventory, finances, and customer data seamlessly with this commercial app, accessible on any device for enhanced business control and profitability.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
