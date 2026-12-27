@@ -5,7 +5,7 @@ export function Footer() {
 
   return (
     <footer className="bg-gray-900 text-gray-300">
-      <div className="container px-4 md:px-6 py-12 md:py-16">
+      <div className="page-container px-4 md:px-6 lg:px-10 py-12 md:py-16">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
             <div className="flex items-center gap-2">

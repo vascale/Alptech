@@ -34,7 +34,7 @@ export function ContactCTA() {
 
   return (
     <section id="contato" className="py-20 md:py-32 bg-gradient-to-br from-gray-50 to-white">
-      <div className="container px-4 md:px-6">
+      <div className="page-container px-4 md:px-6 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-2">
           <div className="space-y-8">
             <div>

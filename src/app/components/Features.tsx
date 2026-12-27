@@ -36,7 +36,7 @@ const features = [
 export function Features() {
   return (
     <section id="recursos" className="py-20 md:py-32 bg-white">
-      <div className="container px-4 md:px-6">
+      <div className="page-container px-4 md:px-6 lg:px-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl mb-4 text-gray-900">
             Recursos Completos para Sua Empresa

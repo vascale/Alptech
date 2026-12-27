@@ -15,7 +15,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
-      <div className="container flex h-16 items-center justify-between px-4 md:px-6">
+      <div className="page-container flex h-16 items-center justify-between px-4 md:px-6 lg:px-10">
         <div className="flex items-center gap-2">
           <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-blue-600 to-blue-800">
             <span className="text-white font-bold">AT</span>
@@ -51,7 +51,7 @@ export function Header() {
       {/* Mobile Navigation */}
       {isMenuOpen && (
         <div className="md:hidden border-t bg-white">
-          <nav className="container flex flex-col gap-4 p-4">
+          <nav className="page-container flex flex-col gap-4 p-4">
             <button onClick={() => scrollToSection("recursos")} className="text-left text-gray-600 hover:text-blue-600 transition-colors py-2">
               Recursos
             </button>

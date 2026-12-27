@@ -4,7 +4,7 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 export function PlatformSection() {
   return (
     <section id="plataformas" className="py-20 md:py-32 bg-gradient-to-br from-gray-50 to-blue-50">
-      <div className="container px-4 md:px-6">
+      <div className="page-container px-4 md:px-6 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-2 items-center">
           <div className="order-2 lg:order-1">
             <div className="rounded-2xl overflow-hidden shadow-2xl">
