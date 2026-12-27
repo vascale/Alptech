@@ -88,7 +88,7 @@ export function ContactCTA() {
             <div className="pt-8 space-y-4 border-t border-gray-200">
               <div className="flex items-center gap-3 text-gray-600">
                 <Phone className="h-5 w-5 text-blue-600" />
-                <span>(11) 3000-0000</span>
+                <span>(61) 2626-1530</span>
               </div>
               <div className="flex items-center gap-3 text-gray-600">
                 <Mail className="h-5 w-5 text-blue-600" />
@@ -96,7 +96,7 @@ export function ContactCTA() {
               </div>
               <div className="flex items-center gap-3 text-gray-600">
                 <MapPin className="h-5 w-5 text-blue-600" />
-                <span>São Paulo, SP - Brasil</span>
+                <span>Brasil</span>
               </div>
             </div>
           </div>

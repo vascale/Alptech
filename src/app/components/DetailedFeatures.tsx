@@ -27,7 +27,6 @@ const detailedFeatures = [
     items: [
       "Cupom fiscal eletrônico",
       "Nota Fiscal de produto (NF-e)",
-      "Nota Fiscal de serviço (NFS-e)",
       "Impressão térmica e A4",
     ],
   },

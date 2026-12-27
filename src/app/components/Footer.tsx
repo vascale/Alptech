@@ -77,7 +77,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-blue-400" />
-                <span>(11) 3000-0000</span>
+                <span>(61) 2626-1530</span>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-blue-400" />
@@ -85,7 +85,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="h-4 w-4 text-blue-400" />
-                <span>São Paulo, SP</span>
+                <span>Brasil</span>
               </li>
             </ul>
           </div>
